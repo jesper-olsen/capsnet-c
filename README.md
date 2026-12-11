@@ -77,13 +77,15 @@ Runs are deterministic for a given seed.
 ## Files
 
 ```
-caps.[ch]      squash, routing layer, margin loss
-conv.[ch]      convolution (im2col + GEMM), ReLU
-dense.[ch]     fully connected layer, sigmoid
-adam.[ch]      Adam
-capsnet.[ch]   the model: forward/backward, initialisation
-gemm.h         matrix product: plain C or CBLAS
-rng.h          splitmix64
-train.c        training program
-*_check.c      gradient checks
+Makefile
+src/
+  caps.[ch]      squash, routing layer, margin loss
+  conv.[ch]      convolution (im2col + GEMM), ReLU
+  dense.[ch]     fully connected layer, sigmoid
+  adam.[ch]      Adam
+  capsnet.[ch]   the model: forward/backward, initialisation
+  gemm.h         matrix product: plain C or CBLAS
+  rng.h          splitmix64
+  train.c        training program
+  *_check.c      gradient checks
 ```
